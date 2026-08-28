@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Box 2",
+    "price": "Rs. 3000",
+    "description": "Aesthetic Gift Box",
+    "image": "/uploads/gift-1787516012187-mze30.jpeg",
+    "badge": "New",
+    "materials": [
+      "Chocolates",
+      "Velvet Box",
+      "Custom Card"
+    ],
+    "swatches": [
+      {
+        "name": "Standard",
+        "color": "#855C08"
+      }
+    ],
+    "quickLookImages": [
+      "/uploads/gift-1787516012187-mze30.jpeg"
+    ],
+    "dimensions": "10x10x4 inches",
+    "category": "Birthday",
+    "id": "gb-1787516012668",
+    "createdAt": "2026-08-23T20:13:32.668Z"
+  },
+  {
+    "name": "Box 1",
+    "price": "Rs. 2500",
+    "description": "Beautiful box",
+    "image": "/uploads/gift-1787515237360-ky3kb.jpeg",
+    "badge": "New",
+    "materials": [
+      "Chocolates",
+      "Velvet Box",
+      "Custom Card"
+    ],
+    "swatches": [
+      {
+        "name": "Standard",
+        "color": "#855C08"
+      }
+    ],
+    "quickLookImages": [
+      "/uploads/gift-1787515237360-ky3kb.jpeg"
+    ],
+    "dimensions": "10x10x4 inches",
+    "category": "Birthday",
+    "id": "gb-1787515237969",
+    "createdAt": "2026-08-23T20:00:37.969Z"
+  }
+]
